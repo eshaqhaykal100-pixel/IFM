@@ -1,4 +1,4 @@
-import matplotlib.dates as mdates
+
 import matplotlib.gridspec as gridspec
 import matplotlib.pyplot as plt
 import pandas as pd
